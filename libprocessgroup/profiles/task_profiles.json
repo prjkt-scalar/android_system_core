@@ -569,7 +569,7 @@
           "Name": "SetTimerSlack",
           "Params":
           {
-            "Slack": "10000000"
+            "Slack": "40000000"
           }
         }
       ]
